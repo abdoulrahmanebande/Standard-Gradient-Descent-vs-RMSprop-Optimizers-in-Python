@@ -1,6 +1,6 @@
 ## 📊 Results: Standard Gradient Descent vs. RMSprop
 
-Both optimizers were trained for **150 epochs** using a learning rate of $\alpha = 0.1$ (with rmsprop $\decay_rate = 0.9$).
+Both optimizers were trained for **150 epochs** using a learning rate of $\alpha = 0.1$ (with rmsprop $\beta = 0.9$).
 
 | Optimization Trajectory | Loss Convergence |
 | :---: | :---: |
